@@ -1,13 +1,14 @@
 id = "historial_camara"
 version = "1.0.0"
 author = "radalvarez"
-author_url = "https://github.com"
+author_url = "https://github.com/radalvarez"
 license = "MIT"
-repository = "https://github.com/ingetrazo-historial-camara"
-download = "https://githubusercontent.com"
+repository = "https://github.com/radalvarez/ingetrazo-historial-camara"
+download = "https://raw.githubusercontent.com/radalvarez/ingetrazo-historial-camara/7713da95235f2bdc0b7eb7a3cdeed9c658b5bfa4/historial_camara.py"
 sha256 = "81bf03138b043a32545c48dbc7a7a92f91f90025c418e6b5cbdda24d5c6de062"
+
 ingetrazo = "0.5.8"
-tags = ["productividad"]
+tags = ["productivity"]
 
 [name]
 es = "Historial de Cámara"
