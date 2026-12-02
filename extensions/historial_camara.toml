@@ -5,7 +5,7 @@ author_url = "https://github.com/radalvarez"
 license = "MIT"
 repository = "https://github.com/radalvarez/ingetrazo-historial-camara"
 download = "https://raw.githubusercontent.com/radalvarez/ingetrazo-historial-camara/7713da95235f2bdc0b7eb7a3cdeed9c658b5bfa4/historial_camara.py"
-sha256 = "81bf03138b043a32545c48dbc7a7a92f91f90025c418e6b5cbdda24d5c6de062"
+sha256 = "0d56bb4aae04a1eb7c2a38b4a6ac8747eb99db76f37ee0d351807b699f6487bd"
 
 ingetrazo = "0.5.8"
 tags = ["productivity"]
