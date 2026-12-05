@@ -1,0 +1,21 @@
+id = "ed3d_joint_push_pull"
+version = "1.0"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_joint_push_pull.py"
+sha256 = "d8414cdfa7a1cdf17bcf48b16c000f4887d797e7a7e819ce9613fdf9ef6d4921"
+ingetrazo = "0.5.11"
+tags = ["drawing"]
+screenshot = "ed3d_joint_push_pull.webp"
+
+[name]
+es = "Empujar/tirar y escalar 3D"
+en = "3D Push Pull / Scale"
+pt = "Empurrar/puxar e escalar 3D"
+
+[summary]
+es = "Engrosa superficies curvas o agranda formas con el ratón (un cilindro sigue siendo un cilindro), o escala una forma entera a una medida exacta o un porcentaje. Con Deshacer."
+en = "Thicken curved surfaces or grow shapes with the mouse (a cylinder stays a cylinder), or scale a whole shape to an exact size or percentage. With Undo."
+pt = "Engrossa superfícies curvas ou aumenta formas com o rato (um cilindro continua cilindro), ou escala uma forma inteira a uma medida exata ou percentagem. Com Desfazer."
