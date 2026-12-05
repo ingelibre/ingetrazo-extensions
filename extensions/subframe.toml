@@ -4,10 +4,11 @@ author = "Phillip Edwards (Eddy)"
 author_url = "https://github.com/eddy-99"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
-download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/38775dfb6ea25fcc565f7e3d3c3d507a27417899/plugins/3D_Eddys/ed3d_subframe.py"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_subframe.py"
 sha256 = "fd987981bff5797dfe24b88418d63a5925db7a6cd2cc04812e5198e353a19ef2"
 ingetrazo = "0.5.11"
 tags = ["drawing", "fabrication"]
+screenshot = "subframe.webp"
 
 [name]
 es = "Subestructura 3D"
