@@ -1,5 +1,5 @@
 id = "myhouse"
-version = "1.5"
+version = "1.6"
 author = "Dario Ilardi"
 author_url = "https://github.com/darioila"
 
@@ -7,18 +7,17 @@ license = "GPL-3.0-or-later"
 
 repository = "https://github.com/darioila/myHouse"
 
-download = "https://github.com/darioila/myHouse/releases/download/v1.5/myhouse.zip"
-sha256 = "a534b97f72b3fcd1f13115690e90a6f0fef8c20bb27f83c85596c5590d0dc2b6"
+download = "https://github.com/darioila/myHouse/releases/download/v1.6/myhouse.zip"
+sha256 = "5c6212a307e39e893a212a2bcd4c0eec9ea7e36c3bc43ed861857bea791357cd"
 
 ingetrazo = "0.5.11"
 
-tags = ["architecture"]
+tags = ["architecture", "terrain", "bim"]
 screenshot = "myhouse.png"
 
 [name]
 es = "MyHouse"
 en = "MyHouse"
-
 [summary]
-es = "Herramientas de modelado arquitectónico para IngeTrazo: muros, puertas, ventanas, escaleras, rampas, losas, techos, vigas, columnas y barandas en una barra propia."
-en = "Architectural modeling tools for IngeTrazo: walls, doors, windows, stairs, ramps, floor slabs, roofs, beams, columns, and railings, all in a dedicated toolbar."
+es = "Herramientas de modelado arquitectónico: plantas, datos IFC, muros, losas, puertas, ventanas, escaleras, rampas, techos, vigas, columnas, barandillas, terreno (excavaciones, terrazas, carreteras) y niveles de elevación reales."
+en = "Architectural modeling tools: story settings, schedules, IFC data, walls, slabs, doors, windows, stairs, ramps, roofs, beams, columns, arches, railings, foundations, terrain (excavations, terracing, roads) and real elevation levels."
