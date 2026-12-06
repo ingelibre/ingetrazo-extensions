@@ -1,5 +1,5 @@
 id = "divide_points"
-version = "0.2.2"
+version = "0.2.3"
 author = "G. Andreotti"
 author_url = "https://github.com/joejivaros"
 
@@ -8,8 +8,8 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/joejivaros/Plugin"
 screenshot = "divide_points.png"
 
-download = "https://github.com/joejivaros/Plugin/releases/download/divide_points-v0.2.2/divide_points-v0.2.2.zip"
-sha256 = "0977be7c85df33c39330e41c2018cf69b556cc45d01e10619f3a30e71d1fce28"
+download = "https://github.com/joejivaros/Plugin/releases/download/divide_points-v0.2.3/divide_points-v0.2.3.zip"
+sha256 = "0e1c43a389d257d6ec57aaee0efa4adcf5d4122a6f35b4b7661c07496f769f5e"
 
 ingetrazo = "0.5.7"
 
