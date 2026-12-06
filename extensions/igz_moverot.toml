@@ -1,0 +1,53 @@
+# Entry for the IngeTrazo extension catalog
+# (https://github.com/ingelibre/ingetrazo-extensions).
+#
+# STATUS: PREPARED — NOT SUBMITTED. Do not open the pull request until the
+# author (em-rezende) authorizes it.
+#
+# To submit: copy this file to that repository as
+# `extensions/igz_moverot.toml`, copy
+# `screenshots/igz_moverot.png` to `screenshots/igz_moverot.png`, and open a
+# pull request (browser: Add file ▸ Create new file / Upload files ▸
+# Propose changes ▸ Create pull request).
+#
+# The `sha256` below is the fingerprint of the exact archive built by
+# `build_zip.py` and uploaded as the `v1.0.0` GitHub Release asset named
+# `igz_moverot-v1.0.0.zip`. If you rebuild the archive, replace `sha256` with
+# the new value the build script prints (or let the automatic check tell you
+# the right one).
+#
+# Adjust `ingetrazo` to the exact IngeTrazo version you tested with if it
+# differs from the value below.
+
+id = "igz_moverot"
+version = "1.0.0"
+author = "Ezequiel M. Rezende"
+author_url = "https://github.com/em-rezende"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/em-rezende/Ingetrazo-igz-moverot"
+download = "https://github.com/em-rezende/Ingetrazo-igz-moverot/releases/download/v1.0.0/igz_moverot-v1.0.0.zip"
+sha256 = "1e179a3000f90b1e580df5e43d33908082bc9de21d45c72c10acce1815e15304"
+ingetrazo = "0.6.4"
+tags = ["productivity"]
+screenshot = "igz_moverot.png"
+
+[name]
+es = "Mover y rotar"
+en = "Move Rotate"
+pt = "Mover e rotar"
+
+[summary]
+es = "Movimiento direccional de precisión, duplicación, deslizamiento por eje, caída vertical y rotación rígida por cuaterniones para uno o varios grupos, cada acción como un paso de deshacer nativo."
+en = "Precision directional move, duplication, axis slide, vertical drop and rigid quaternion rotation for one or many selected groups and components, each action a native undo step."
+pt = "Movimentação direcional de precisão, duplicação, deslizamento por eixo, queda vertical e rotação rígida por quatérnios para um ou vários grupos, cada ação como um passo de desfazer nativo."
+
+[description]
+en = """A floating, non-modal dialog for IngeTrazo that moves, duplicates, slides and drops one or many selected groups or component instances along X, Y and Z, and rotates them rigidly about X, Y or Z.
+
+- 8-way planar and vertical nudge by a custom step (Dist), plus the diagonals NW/NE/SW/SE.
+- Duplicate on move with Ctrl; slide strictly along an axis with Shift.
+- Move the whole selection so its combined bounding-box minimum lands on (0, 0, 0), or drop each group onto Z = 0.
+- CCW/CW rotation by a custom angle (Deg) around each group's bounding-box centre, random rotation within [-Deg, +Deg], and a Reset that restores orientation with the inverse quaternion.
+- Multi-selection is preserved via CompoundCommand; every operation is one native Undo/Redo step.
+- Optional keyboard arrow capture (arrow keys, PgUp/PgDn) with Ctrl (copy) and Shift (slide); Esc returns focus to the viewport.
+- Remembers toolbar position/visibility and the Dist/Deg/axis values via QSettings; themed SVG icons and localized strings (en, pt-BR, es, de, fr, it, zh)."""
