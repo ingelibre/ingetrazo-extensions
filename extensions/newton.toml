@@ -1,5 +1,5 @@
 id = "newton"
-version = "0.16.0"
+version = "0.17.0"
 author = "Tristan Cebulla"
 author_url = "https://github.com/d1rty-pixel"
 
@@ -7,8 +7,8 @@ license = "GPL-3.0-or-later"
 
 repository = "https://github.com/d1rty-pixel/ingetrazo-newton"
 
-download = "https://github.com/d1rty-pixel/ingetrazo-newton/releases/download/v0.16.0/newton-0.16.0.zip"
-sha256 = "e5c4ce59243d90ae4b29d8f76f7ce60b113f53cabf45cc8acf9eadac61fb4262"
+download = "https://github.com/d1rty-pixel/ingetrazo-newton/releases/download/v0.17.0/newton-0.17.0.zip"
+sha256 = "7b2dff2fe4d5442f898711f70ae0162d06cf0631b7e39b20ecdaec0e4c1f26a4"
 
 ingetrazo = "0.6.0"
 

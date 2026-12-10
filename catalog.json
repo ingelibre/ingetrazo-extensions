@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-06T20:32Z",
+ "generated": "2026-12-09T23:55Z",
  "tags": [
   "analysis",
   "architecture",
@@ -390,13 +390,13 @@
   },
   {
    "id": "low_relief",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_low_relief.py",
-   "sha256": "5b44eaeabf0929ad47259ee84aa774b3153a97287b98260c7a9e068776c01a12",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_low_relief.py",
+   "sha256": "4f123ad41f110b2f790709a67c1c675ddc33b463476f52fb1cea0fa65d0e88c3",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -414,19 +414,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-29T09:29Z",
-   "updated_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "adc2652fc5ef1b74",
    "thumb": "low_relief.webp"
   },
   {
    "id": "plugins_toolbar",
-   "version": "1.28",
+   "version": "1.29",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
-   "sha256": "03f61c2a963c5e0dbdb12587fa65b7e02f4f3e4493b1b0265313640f3bd1aa6d",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
+   "sha256": "164d3878706e0cf521f658c02628dd0848e06bd24c88ca6ae53dbb942aee775b",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -444,7 +444,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-06T20:31Z",
+   "updated_at": "2026-12-09T23:40Z",
    "screenshot_sha": "f8ac91d11b01ea0b",
    "thumb": "plugins_toolbar.webp"
   },
@@ -688,13 +688,13 @@
   },
   {
    "id": "notepad",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_notepad.py",
-   "sha256": "392e2d744b183b3f518271d2bd1e92f8523c07c75fddb19afbc9e367166e06f4",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_notepad.py",
+   "sha256": "b377a4dc111f1279b365a9accaadfeae1f36cdfe04e14d999504713d412bd30a",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -712,19 +712,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-06T20:31Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "d676b268b66f49e9",
    "thumb": "notepad.webp"
   },
   {
    "id": "centre_finder",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_centre_finder.py",
-   "sha256": "58960d07a299bc57e00b814640ce1b48b797e4729a5ac4dce63d923eb71c0757",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_centre_finder.py",
+   "sha256": "6a459c308851f1312892472f2b55a827352e1df46815d19f65968c1343c28dbf",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -743,19 +743,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:48Z",
-   "updated_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "cbfac86dec65b8f5",
    "thumb": "centre_finder.webp"
   },
   {
    "id": "ed3d_update_checker",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_update_checker.py",
-   "sha256": "9430662b7be70282e18880516def21aab98e12e6ee4a0325f014fa1ce22a20d4",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_update_checker.py",
+   "sha256": "ce14f4ddb57790a5fa914e5f7fd07f3dd6733c5696d7388a2e90311fb4fd8854",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -773,19 +773,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-22T23:34Z",
-   "updated_at": "2026-11-22T23:34Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "da8f9ea1185e2e8e",
    "thumb": "ed3d_update_checker.webp"
   },
   {
    "id": "find_replace",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_find_replace.py",
-   "sha256": "d0dca4a51fd57c280a0c02a3a924e400f561136c506c8792973eba5397874477",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_find_replace.py",
+   "sha256": "b6661141b89907d535273649d52f811b9cf562fa3592a11e405fe0d6a38f2e01",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity",
@@ -804,7 +804,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T12:36Z",
-   "updated_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "bd26f1a5d2c660d6",
    "thumb": "find_replace.webp"
   },
@@ -878,13 +878,13 @@
   },
   {
    "id": "gutters_downpipes",
-   "version": "1.6",
+   "version": "1.7",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_gutters_downpipes.py",
-   "sha256": "ea172443eb4a7ed9d242908153a357063e65e79f4ba62067ee4fb1f737ca9e7e",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_gutters_downpipes.py",
+   "sha256": "4b9f5122814da626c1578bd3e02b8dc0dd515f34f2703cb84907cd811f8ca9be",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -902,19 +902,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-28T11:11Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "ce543dc2da605cf9",
    "thumb": "gutters_downpipes.webp"
   },
   {
    "id": "layers_colours",
-   "version": "1.7",
+   "version": "1.8",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/38775dfb6ea25fcc565f7e3d3c3d507a27417899/plugins/3D_Eddys/ed3d_layers_colours.py",
-   "sha256": "48b942582eb137ad1fa6e90634e667d6506a501385c5da0fca33dcad6c872f1d",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_layers_colours.py",
+   "sha256": "d3779acfbd03f1998f2da00f19bf66bc0a8e26f5f9d69f50c98d8121fab82544",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity",
@@ -933,19 +933,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-14T17:46Z",
-   "updated_at": "2026-11-28T11:12Z",
+   "updated_at": "2026-12-09T23:40Z",
    "screenshot_sha": "6df771eb5f3c7bba",
    "thumb": "layers_colours.webp"
   },
   {
    "id": "signs",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_signs.py",
-   "sha256": "bc1cecf632aa29b9ef0c62af8ab0a207c6c137f2ad996b6bf836d28db66a02c4",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_signs.py",
+   "sha256": "f4bdde2b5a21db98d987a4fbdc1a31fa89f409262e204fdcfabeddb3d3651b29",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -963,7 +963,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-29T09:29Z",
-   "updated_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "35ddc29f18990a5b",
    "thumb": "signs.webp"
   },
@@ -1007,13 +1007,13 @@
   },
   {
    "id": "corrugated_iron",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_corrugated_iron.py",
-   "sha256": "7345d95789297f0f9f1de8bbcc7bbf59b19a5c22e73452f727f4e9db27c86d27",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_corrugated_iron.py",
+   "sha256": "9f4729baaf9621031614928c51030894f64dd20960a17076bfb92011c010aa0c",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -1032,19 +1032,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:47Z",
-   "updated_at": "2026-11-19T20:42Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "ad1740c3f1bd72f8",
    "thumb": "corrugated_iron.webp"
   },
   {
    "id": "chimneys",
-   "version": "1.7",
+   "version": "1.8",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_chimneys.py",
-   "sha256": "f361f8f860dbca5a1cc4eba154fed6bb874560ab5771482edd4775fbd1290a8e",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_chimneys.py",
+   "sha256": "456cb09f2f22477ea3f61abf3b9befe7175ca939744e65dc12677bb84a96d747",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -1063,7 +1063,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:48Z",
-   "updated_at": "2026-11-28T11:10Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "d478ce64ad9f003a",
    "thumb": "chimneys.webp"
   },
@@ -1105,13 +1105,13 @@
   },
   {
    "id": "place_along",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_place_along.py",
-   "sha256": "b9295f0db9e9fff2ee0acf5ffeaaee2910eecc30f6a5cd800bb625928adbb287",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_place_along.py",
+   "sha256": "abd07a14572413d51db472ab148cfe9219860e50315dfc61653a9dd491f834ed",
    "ingetrazo": "0.5.11",
    "tags": [
     "fabrication",
@@ -1130,7 +1130,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T12:36Z",
-   "updated_at": "2026-12-06T20:31Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "de806616afac5a2d",
    "thumb": "place_along.webp"
   },
@@ -1205,13 +1205,13 @@
   },
   {
    "id": "skp_dc_import",
-   "version": "0.8.1",
+   "version": "0.9.0",
    "author": "moominot",
    "author_url": "https://github.com/moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-skp-dc-import",
-   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/skp_dc_import-v0.8.1/skp_dc_import-0.8.1.zip",
-   "sha256": "b05d254af75767c6f03f91f1687ccac86fa9cd3117745ff14769d514cd90d1f7",
+   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/skp_dc_import-v0.9.0/skp_dc_import-0.9.0.zip",
+   "sha256": "0d0745365effaf19f82a84ab4ce66ad8b8f73a5ab5ff95345c3510da4ec901ed",
    "ingetrazo": "0.6.2.1",
    "tags": [
     "import-export",
@@ -1230,11 +1230,11 @@
     "pt": "Abre arquivos .skp mantendo seus componentes e os atributos, fórmulas e opções dinâmicos de cada peça, e salva o desenho de volta em .skp com eles. Edite-os com «Componentes dinâmicos: opções e fórmulas»."
    },
    "description": {
-    "en": "Imports a .skp with its component tree: every part becomes a nested IngeTrazo component, repeated parts share their geometry, and each part keeps its dynamic attributes, formulas and options. A dynamic component saved as its own file (a library component) comes in as one component with its top-level options. Every .skp version is read, 2020 and older included (a newer OpenSKP is bundled to read definition and model attributes). Export .skp writes groups, components, materials, textures and that data in the 2017 format, so the components keep working as dynamic components. Options and formulas are edited with the separate «Dynamic components: options and formulas» extension (dc_tools). Note: .skp export uses OpenSKP's blank template, which is not included: the settings window downloads it from OpenSKP (fixed commit, SHA-256 checked) or takes your own copy. Import works without it."
+    "en": "Imports a .skp with its component tree: every part becomes a nested IngeTrazo component, repeated parts share their geometry, and each part keeps its dynamic attributes, formulas and options. A dynamic component saved as its own file (a library component) comes in as one component with its top-level options. Every .skp version is read, 2020 and older included (OpenSKP 1.8 is bundled). Export .skp writes groups, components, materials, textures and that data in the 2017 format, so the components keep working as dynamic components. Options and formulas are edited with the separate «Dynamic components: options and formulas» extension (dc_tools). Nothing to download: OpenSKP builds the empty document for the export itself."
    },
    "reviewed": false,
    "added_at": "2026-11-22T23:34Z",
-   "updated_at": "2026-11-24T19:08Z",
+   "updated_at": "2026-12-09T23:40Z",
    "screenshot_sha": "fd4f2744072271f7",
    "thumb": "skp_dc_import.webp"
   },
@@ -1489,13 +1489,13 @@
   },
   {
    "id": "photo_to_building",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0615378af10738e6477f99f0b21b240825540694/plugins/3D_Eddys/ed3d_photo_to_building.py",
-   "sha256": "584118452829423257b36122b8caf7544e513143749e0de15a4b87bb62126416",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_photo_to_building.py",
+   "sha256": "28abdd46a5ae2e822d909df7219d9604827b0b0ecc2135986ee78b48ea7f6644",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -1513,7 +1513,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-01T20:47Z",
-   "updated_at": "2026-12-01T20:47Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "2ff05e164d6b187f",
    "thumb": "photo_to_building.webp"
   },
@@ -1667,13 +1667,13 @@
   },
   {
    "id": "ed3d_joint_push_pull",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_joint_push_pull.py",
-   "sha256": "d8414cdfa7a1cdf17bcf48b16c000f4887d797e7a7e819ce9613fdf9ef6d4921",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_joint_push_pull.py",
+   "sha256": "51ec53e03e683ac99d3301d8149aecc34557ed3761d8b387c24f51366cea6c9f",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing"
@@ -1691,19 +1691,19 @@
    },
    "reviewed": false,
    "added_at": "2026-12-06T20:30Z",
-   "updated_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "0b6edbd34ae4034f",
    "thumb": "ed3d_joint_push_pull.webp"
   },
   {
    "id": "quick_links",
-   "version": "1.1",
+   "version": "1.2",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/696083f24d35aff1d7e9d8c190ae29de254f0f95/plugins/3D_Eddys/ed3d_quick_links.py",
-   "sha256": "1eef3e0181664f602f217bb5648619bd9b0afdb094acbe26b506e574ced383a2",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_quick_links.py",
+   "sha256": "43ed408eb80d98662571b6796bcde24ec14c98edcb76af1227a13d0c6d43a435",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -1721,19 +1721,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T12:36Z",
-   "updated_at": "2026-11-15T17:49Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "127b584e4740ef69",
    "thumb": "quick_links.webp"
   },
   {
    "id": "wrap",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_wrap.py",
-   "sha256": "0e6f8a33ab53bf9947e1737b1cc84abb77a26c67ace29cec9f13624a97bd9a0a",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_wrap.py",
+   "sha256": "3395f7fcbd67183f91f36a208b6758a0be4b2709c4f8256aa2c56baacb91139f",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -1752,19 +1752,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-19T08:24Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "b92f0c2aed2d47d2",
    "thumb": "wrap.webp"
   },
   {
    "id": "print_scaler",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/8a6e32de7cb4cbb3dd76402ebca702ae4e43840d/plugins/3D_Eddys/ed3d_print_scaler.py",
-   "sha256": "1ec4723e54ebd72a17ad6a23a8c5e425c804236b75f227e1a3f249513ecc7f79",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_print_scaler.py",
+   "sha256": "6ee1ce448f0ad71b75f8517bc6c9fa36673c56f3c93585a2ee618b631fd47e5f",
    "ingetrazo": "0.5.11",
    "tags": [
     "fabrication"
@@ -1782,19 +1782,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-22T00:04Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "3ac33e01e8388c56",
    "thumb": "print_scaler.webp"
   },
   {
    "id": "shop_fronts",
-   "version": "1.1",
+   "version": "1.2",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0615378af10738e6477f99f0b21b240825540694/plugins/3D_Eddys/ed3d_shop_fronts.py",
-   "sha256": "f5733430c4652038d4582975681c53ca2c3b3eddab20ce738e65c37a180be663",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_shop_fronts.py",
+   "sha256": "c95e6f9cc19e05ffc8b14041e38d82fb2ff73d69351e0ed157637b8e3ba07576",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -1812,7 +1812,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-29T09:29Z",
-   "updated_at": "2026-12-01T18:53Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "f19ba8b9eabf49c0",
    "thumb": "shop_fronts.webp"
   },
@@ -1880,13 +1880,13 @@
   },
   {
    "id": "scale_converter",
-   "version": "1.10",
+   "version": "1.11",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_scale_converter.py",
-   "sha256": "2265763ee0494415b74fb94fca65307d14a6403b0dbc30e651dfd8726126b4be",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_scale_converter.py",
+   "sha256": "c17c6a6335cca9d6b755c9f81e48e752bd9dfd1f1d0e065d5e0de7695cc8c4e4",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -1904,19 +1904,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-12-06T20:31Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "b087d056d62bc95a",
    "thumb": "scale_converter.webp"
   },
   {
    "id": "brick_block_studio",
-   "version": "2.13",
+   "version": "2.14",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/b70a4c4af18d912674bc895e06b35b4889ac2dd2/plugins/3D_Eddys/ed3d_brick_block_studio.py",
-   "sha256": "3e10f148fdc0bcb5902af2b5c67d64b6df1f28f62888a0e8e9a003363aa0d4bb",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_brick_block_studio.py",
+   "sha256": "39a40ce69d53880c9f5bcc09183baa09326cb8781719d1eeca8277bbe1623298",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -1935,7 +1935,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-23T11:13Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "30b72debad88df1d",
    "thumb": "brick_block_studio.webp"
   },
@@ -2144,13 +2144,13 @@
   },
   {
    "id": "blend",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_blend.py",
-   "sha256": "e4a6735b3837a5f37305f3e6205724f81f5c08c60ac3ae23476c8805972be837",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_blend.py",
+   "sha256": "554fa010078a23b9d1a9eb7fadb3f55226419f94bf4e8e0e488e46d2108bca7d",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -2169,7 +2169,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-12T15:21Z",
-   "updated_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "a8845d282fb397e5",
    "thumb": "blend.webp"
   },
@@ -2267,13 +2267,13 @@
   },
   {
    "id": "ed3d_farm_industrial",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_farm_industrial.py",
-   "sha256": "7411d255978d95649e071138c6816fa0f7cc5c9514856113104ae44024d8db9b",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_farm_industrial.py",
+   "sha256": "ec3ccc3ed319c0518d2d2914a3877e845b67c51e6ae01addcd5525d126b8eef7",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -2292,7 +2292,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-06T20:30Z",
-   "updated_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "0431fa7a80cc3faa",
    "thumb": "ed3d_farm_industrial.webp"
   },
@@ -2390,13 +2390,13 @@
   },
   {
    "id": "ed3d_openings",
-   "version": "1.8",
+   "version": "1.9",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_openings.py",
-   "sha256": "a3c31cd534ea9c558797d78598ff2a3cb965a7e1268e68c161146d8131e38ddd",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_openings.py",
+   "sha256": "330f8f616eb0b559f3aa03bb69d1f348ed641df1cfe19d7dfd004685f8ec3486",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -2415,19 +2415,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T15:08Z",
-   "updated_at": "2026-12-01T18:49Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "73a14c9884cb5074",
    "thumb": "ed3d_openings.webp"
   },
   {
    "id": "better_icons",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_better_icons.py",
-   "sha256": "1706f8d2dd6688febd59372761cba7236ac22b45d2325aa984b3db20a25c7380",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_better_icons.py",
+   "sha256": "2757b7715120405882d6fb44395ac3f8f680ea8c4a3784948b8bd4aa7da8ab31",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -2445,7 +2445,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:47Z",
-   "updated_at": "2026-11-21T16:05Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "f9fcc87012b833a9",
    "thumb": "better_icons.webp"
   },
@@ -2964,13 +2964,13 @@
   },
   {
    "id": "card_kit",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_card_kit.py",
-   "sha256": "72c54ae96734ebe3ed1de95c3b40c1571da967b37d9cff05c7987b39d9d0dfdb",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_card_kit.py",
+   "sha256": "cb417799a900a749e3b0b9f2d7525db14365f067ff0b6751268538423ce13ed4",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -2988,7 +2988,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-29T09:29Z",
-   "updated_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "f06ca1a2b3da682c",
    "thumb": "card_kit.webp"
   },
@@ -3085,13 +3085,13 @@
   },
   {
    "id": "cutlist",
-   "version": "0.2.6",
+   "version": "0.2.8",
    "author": "Ronaldo Alves",
    "author_url": "https://github.com/ronaldogalves",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/ronaldogalves/cutlist-ingetrazo",
-   "download": "https://github.com/ronaldogalves/cutlist-ingetrazo/releases/download/v0.2.6/cutlist-0.2.6.zip",
-   "sha256": "3aafece631313cad61dcf0fce01ae013e775232631db38c7ad9b24bb08a9bb6b",
+   "download": "https://github.com/ronaldogalves/cutlist-ingetrazo/releases/download/v0.2.8/cutlist-0.2.8.zip",
+   "sha256": "0387f478832a446e9a107db6d3020119d9c00c938503f31cf33f5ae4ff51f9dd",
    "ingetrazo": "0.6.4.2",
    "tags": [
     "fabrication",
@@ -3110,7 +3110,7 @@
    },
    "reviewed": false,
    "added_at": "2026-10-21T20:31Z",
-   "updated_at": "2026-11-30T19:51Z",
+   "updated_at": "2026-12-09T23:40Z",
    "screenshot_sha": "8a775ff373a603f0",
    "thumb": "cutlist.webp"
   },
@@ -3147,13 +3147,13 @@
   },
   {
    "id": "timeline",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_timeline.py",
-   "sha256": "9d17c08de1f7de75ff3c24c04ff0554838387d73393b4ab83b714fee9cdb7174",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_timeline.py",
+   "sha256": "2e958f604b5a03672e07f627512dfd0882944d7d2465b86d4bf9f180b9001e91",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -3171,19 +3171,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T13:09Z",
-   "updated_at": "2026-11-19T20:54Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "22d89cfcd981d963",
    "thumb": "timeline.webp"
   },
   {
    "id": "station_canopies",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2c5aa699c9dec68fcaf8af7ef8a66005f40d39d2/plugins/3D_Eddys/ed3d_station_canopies.py",
-   "sha256": "6b4945bef590c74303074495926e2a7dd48b6aa21921b5fa4aee31db88760f73",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_station_canopies.py",
+   "sha256": "28110254a3c230eff398d0d5c2561572959ffabe7ef4b63efb8c3a47f107b7fe",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -3201,7 +3201,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:48Z",
-   "updated_at": "2026-11-28T16:00Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "a55c71e283f7f2aa",
    "thumb": "station_canopies.webp"
   },
@@ -3300,13 +3300,13 @@
   },
   {
    "id": "show_hide",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/db906292de553144eb2acbc48df6a8aa95e2b897/plugins/3D_Eddys/ed3d_show_hide.py",
-   "sha256": "295b4b120a27b1146c7834ff1ee74351d4144f8be2c77cadf3b9dabd528af14b",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_show_hide.py",
+   "sha256": "3baf36dd96b2978e3beac081f18998b4e935cb10b0e16b1f60cb9af7494eeffe",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -3324,7 +3324,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-29T09:29Z",
-   "updated_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-09T23:40Z",
    "screenshot_sha": "54961764059130ed",
    "thumb": "show_hide.webp"
   },
@@ -3422,13 +3422,13 @@
   },
   {
    "id": "realistic_wall",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0615378af10738e6477f99f0b21b240825540694/plugins/3D_Eddys/ed3d_realistic_wall.py",
-   "sha256": "1b0815ad90c31393e6da1d9de79f3c118865e009dd08351947eeb2e44c13e2cc",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_realistic_wall.py",
+   "sha256": "f5365166c24976bd7352857df752ae52f667dec25943fdb51d0c8337e82ffac3",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -3446,7 +3446,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-01T20:48Z",
-   "updated_at": "2026-12-01T20:48Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "30c198b720f665c2",
    "thumb": "realistic_wall.webp"
   },
@@ -3608,13 +3608,13 @@
   },
   {
    "id": "newton",
-   "version": "0.16.0",
+   "version": "0.17.0",
    "author": "Tristan Cebulla",
    "author_url": "https://github.com/d1rty-pixel",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/d1rty-pixel/ingetrazo-newton",
-   "download": "https://github.com/d1rty-pixel/ingetrazo-newton/releases/download/v0.16.0/newton-0.16.0.zip",
-   "sha256": "e5c4ce59243d90ae4b29d8f76f7ce60b113f53cabf45cc8acf9eadac61fb4262",
+   "download": "https://github.com/d1rty-pixel/ingetrazo-newton/releases/download/v0.17.0/newton-0.17.0.zip",
+   "sha256": "7b2dff2fe4d5442f898711f70ae0162d06cf0631b7e39b20ecdaec0e4c1f26a4",
    "ingetrazo": "0.6.0",
    "tags": [
     "analysis",
@@ -3637,7 +3637,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T12:46Z",
-   "updated_at": "2026-11-12T15:21Z",
+   "updated_at": "2026-12-09T23:40Z",
    "screenshot_sha": "d908a0c7b7fc43a3",
    "thumb": "newton.webp"
   },
@@ -3908,13 +3908,13 @@
   },
   {
    "id": "floor_plan",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_floor_plan.py",
-   "sha256": "0105f58a1b4f54adc2e617e3751fbd8195a4c69b2e0b1c9ca638f8174c225541",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_floor_plan.py",
+   "sha256": "faaa65ec82313b2ad6644a36a2a9fd5f856e9805bfccef9d58453024ad96521a",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -3933,7 +3933,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T05:32Z",
-   "updated_at": "2026-12-06T20:31Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "92a5897b5c620f42",
    "thumb": "floor_plan.webp"
   },
@@ -3970,13 +3970,13 @@
   },
   {
    "id": "bridges_arches",
-   "version": "1.1",
+   "version": "1.2",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/834f3a00033f30a96b8ec2ad62f14894d12322fd/plugins/3D_Eddys/ed3d_bridges_arches.py",
-   "sha256": "d43e751badb3c00e6af05925a359d7b920a633166b0fe0416823a259b43dc120",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_bridges_arches.py",
+   "sha256": "b6b1056b35a83440701950c92829fbda85ba33108bd5e1df4668a401fc67dccc",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -3994,19 +3994,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-29T09:29Z",
-   "updated_at": "2026-12-02T15:49Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "f0d99573bf80e88c",
    "thumb": "bridges_arches.webp"
   },
   {
    "id": "period_doors",
-   "version": "1.12",
+   "version": "1.13",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_period_doors.py",
-   "sha256": "a6447a227feb48c4940f18d96142faf4fb58531c4a1b7fcb99082e4c760ce1ef",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_period_doors.py",
+   "sha256": "c911765c67323267448b88c042468535e5eba67abd5218af7d230e89c9a8ac37",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -4024,7 +4024,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-28T11:13Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "88767e60c64894c4",
    "thumb": "period_doors.webp"
   },
@@ -4061,13 +4061,13 @@
   },
   {
    "id": "ed3d_round_bevel",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_round_bevel.py",
-   "sha256": "51fb6ed5246fbf087ead6a38f22b45793cb1f884992efcd21ea72d2d5f21c15f",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_round_bevel.py",
+   "sha256": "53e591d29ac9c9688a55dbaa25069bd67fe8f8a1fc98e6d802906e8ea2594fef",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing"
@@ -4085,7 +4085,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-06T20:31Z",
-   "updated_at": "2026-12-06T20:31Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "9e6ec93f2ab46324",
    "thumb": "ed3d_round_bevel.webp"
   },
@@ -4191,13 +4191,13 @@
   },
   {
    "id": "ed3d_resegment",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_resegment.py",
-   "sha256": "3fdc33224e37dc2ddb8a4c644cd1295814ebab5857e96811e0f324ba687c835e",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_resegment.py",
+   "sha256": "7e8eed3b938622e1b57eff2f481b34522c3f80011afe7492945100bbb5f15796",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing"
@@ -4215,7 +4215,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-06T20:30Z",
-   "updated_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "dc6c25792e9d8186",
    "thumb": "ed3d_resegment.webp"
   },
@@ -4340,6 +4340,37 @@
    "thumb": "path_select_tool.webp"
   },
   {
+   "id": "ed3d_signals",
+   "version": "1.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_signals.py",
+   "sha256": "a38d877caf01ce5943c734f0c4bf8e68591ff063c3adb077d0f184a7efb547df",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_signals.webp",
+   "name": {
+    "es": "Señales ferroviarias 3D",
+    "en": "3D Railway Signals",
+    "pt": "Sinais ferroviários 3D"
+   },
+   "summary": {
+    "es": "Señales de semáforo y luminosas (Reino Unido, EE. UU. y Alemania), pórticos, señales de maniobra, letreros de vía, palancas de cabina y canaletas de cables, con huecos para LED y brazos que se mueven, listas para imprimir.",
+    "en": "Semaphore and colour light signals (UK, USA and Germany), gantries, shunting signals, lineside signs, lever frames and cable troughing, with LED pockets and working arms, ready to print.",
+    "pt": "Sinais de semáforo e luminosos (Reino Unido, EUA e Alemanha), pórticos, sinais de manobra, placas de via, alavancas de cabine e calhas de cabos, com cavidades para LED e braços que se movem, prontos a imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-09T23:55Z",
+   "updated_at": "2026-12-09T23:55Z",
+   "screenshot_sha": "8026a7e07e2a6cf3",
+   "thumb": "ed3d_signals.webp"
+  },
+  {
    "id": "weld_tool",
    "version": "1.3",
    "author": "Pesi (pesi3d.de)",
@@ -4435,13 +4466,13 @@
   },
   {
    "id": "subframe",
-   "version": "1.6",
+   "version": "1.7",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_subframe.py",
-   "sha256": "fd987981bff5797dfe24b88418d63a5925db7a6cd2cc04812e5198e353a19ef2",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_subframe.py",
+   "sha256": "4bc530381494631f27cb55e4cf46894e55bd62c6735944a29d69bb065a8f86a2",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -4460,7 +4491,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T05:31Z",
-   "updated_at": "2026-11-28T11:17Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "de8bb6c188ed4536",
    "thumb": "subframe.webp"
   },
@@ -4503,13 +4534,13 @@
   },
   {
    "id": "wood_planking",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_wood_planking.py",
-   "sha256": "98a20ca8812786adb4957aad6d85a6bdc478228b2d200b1d6cad05d8b9d9447b",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_wood_planking.py",
+   "sha256": "637b13194d399aaf2443fff7fd886fae67ec962f95187fa234dd45a2c171e91d",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -4528,7 +4559,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-19T20:55Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "d85938cdeff2101d",
    "thumb": "wood_planking.webp"
   },
@@ -4564,13 +4595,13 @@
   },
   {
    "id": "roof_tiles",
-   "version": "1.11",
+   "version": "1.12",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_roof_tiles.py",
-   "sha256": "ece87d8351cf4c866ca0bfb9b48f16984d471bee1d1dcb14472979ca8bb1dff4",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_roof_tiles.py",
+   "sha256": "d0adf703dcfac6afd8190c81a026eff09fe01c5f2c80317f78cf76601a749388",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -4589,7 +4620,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-28T11:15Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "8660e114b7ec7ed4",
    "thumb": "roof_tiles.webp"
   },
@@ -4628,13 +4659,13 @@
   },
   {
    "id": "ed3d_text_on_object",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_text_on_object.py",
-   "sha256": "c6273daa4a1eae38156c3dd26238401428f1071c603332769d855e89e1cb1b1e",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_text_on_object.py",
+   "sha256": "1186510d2f32880a043b4cafb0413890268b8ce063509faa1799a127a719a0d1",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -4653,7 +4684,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-06T20:30Z",
-   "updated_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "7247967c76f50321",
    "thumb": "ed3d_text_on_object.webp"
   },
@@ -4748,13 +4779,13 @@
   },
   {
    "id": "loft",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_loft.py",
-   "sha256": "aac6637a03de0a52ffe88e7413a8baa097e1aed5ab4439fb1f84e17042861002",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_loft.py",
+   "sha256": "33c7be3b372bf6606150def34ddd36d79758763dd7c1626152ea87e3e68742d0",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing"
@@ -4772,7 +4803,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:46Z",
-   "updated_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "1c2b8135a4c74c5b",
    "thumb": "loft.webp"
   },
@@ -4808,13 +4839,13 @@
   },
   {
    "id": "soil_waste_pipes",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_soil_waste_pipes.py",
-   "sha256": "b31b68e2fbbb25d3127da748d73518e0363e16fbd0198aeb19f75a05ffb881e8",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_soil_waste_pipes.py",
+   "sha256": "6f819044a3353c66ddb6905f73598939c512ca236c9f295efb31857bec3437c1",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -4832,7 +4863,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-20T21:19Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "f130ff30b0546ed9",
    "thumb": "soil_waste_pipes.webp"
   },
@@ -4928,13 +4959,13 @@
   },
   {
    "id": "fences_gates",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_fences_gates.py",
-   "sha256": "36538da7dfd1f00fa67983f75cc885b0eb541814ab61c27a0b2003c58c7502f4",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_fences_gates.py",
+   "sha256": "549684866fa11e0feb322ba32a55720cf3ae4d449cbd0d46dfb6e623612a0723",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -4952,19 +4983,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-19T20:44Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "cf75b03f65d0d878",
    "thumb": "fences_gates.webp"
   },
   {
    "id": "period_windows",
-   "version": "1.10",
+   "version": "1.11",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/0361209f0dfd3a00ddef4dbe56613461e31cfac3/plugins/3D_Eddys/ed3d_period_windows.py",
-   "sha256": "4a048ae0fd3a1b2c8a6e8fcddeb88e6ac71a694d97113e5a1642f9e7f881db95",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_period_windows.py",
+   "sha256": "20efc6e5659cf99a04ce41b46a8f7007059531c03441a41a88d67f132e1276bd",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -4982,7 +5013,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-27T09:17Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "3cce1d668916b7ce",
    "thumb": "period_windows.webp"
   },
