@@ -1,0 +1,29 @@
+id = "igz_shell"
+version = "1.0.0"
+author = "Ezequiel M. Rezende"
+author_url = "https://github.com/em-rezende"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/em-rezende/Ingetrazo-igz-shell"
+
+# Release asset under the tag v1.0.0 (must not point at a branch).
+download = "https://github.com/em-rezende/Ingetrazo-igz-shell/releases/download/v1.0.0/igz_shell-1.0.0.zip"
+sha256 = "a493627429bf58bea3614f84bd1ee80629b530e876610c92aea88c4a2f75a4e6"
+
+ingetrazo = "0.6.4.2"
+tags = ["architecture", "productivity", "education"]
+screenshot = "igz_shell.png"
+
+[name]
+es = "Concha Paramétrica"
+en = "Parametric Shell"
+pt = "Concha Paramétrica"
+
+[summary]
+es = "Genera conchas 3D paramétricas a partir del modelo morfológico de espiral logarítmica de Raup (W, D, T, S), con 14 preajustes científicos, panel lateral y deshacer."
+en = "Generates parametric 3D shells from Raup's logarithmic-spiral morphological model (W, D, T, S), with 14 scientific presets, a side panel and undo support."
+pt = "Gera conchas 3D paramétricas a partir do modelo morfológico de espiral logarítmica de Raup (W, D, T, S), com 14 predefinições científicas, painel lateral e desfazer."
+
+[description]
+es = "Herramienta de modelado 3D procedural: genera mallas de conchas biológicamente inspiradas y matemáticamente rigurosas según el modelo de espiral logarítmica de Raup. Ofrece control en tiempo real desde un panel lateral, eje de enrollamiento (X/Y/Z), sentido horario/antihorario (sinistral/dextral), curva generadora circular o elíptica, espesor de pared interna sin auto-intersecciones, tapas de cierre, suavizado de aristas por ángulo diedro, 14 preajustes científicos, 7 idiomas y deshacer/redo atómico."
+en = "Procedural 3D modelling tool: generates biologically inspired, mathematically rigorous shell meshes from Raup's logarithmic-spiral model. Real-time side-panel control, coiling axis (X/Y/Z), clockwise/counter-clockwise (sinistral/dextral), circular or elliptical generating curve, non-self-intersecting inner wall thickness, closing caps, dihedral-angle edge smoothing, 14 scientific presets, 7 languages and atomic undo/redo."
+pt = "Ferramenta de modelagem 3D procedural: gera malhas de conchas inspiradas na biologia e matematicamente rigorosas a partir do modelo de espiral logarítmica de Raup. Controle em tempo real pelo painel lateral, eixo de enrolamento (X/Y/Z), sentido horário/anti-horário (sinistral/dextral), curva geradora circular ou elíptica, espessura de parede interna sem auto-interseções, tampas de fechamento, suavização de arestas por ângulo diedro, 14 predefinições científicas, 7 idiomas e desfazer/refazer atômico."
