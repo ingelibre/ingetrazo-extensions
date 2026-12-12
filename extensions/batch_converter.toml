@@ -1,0 +1,25 @@
+id = "batch_converter"
+version = "0.2.0"
+author = "G. Andreotti"
+author_url = "https://github.com/joejivaros"
+
+license = "GPL-3.0-or-later"
+
+repository = "https://github.com/joejivaros/Plugin"
+
+download = "https://github.com/joejivaros/Plugin/releases/download/batch_converter-v0.2.0/batch_converter-v0.2.0.zip"
+sha256 = "dcee80224cf5ced1e39e8a3d5cb371973b64a8eece1796684fdc770b7efd13bd"
+
+ingetrazo = "0.6.4"
+
+tags = ["import-export", "productivity"]
+
+[name]
+en = "Batch Converter"
+es = "Conversor por lotes"
+pt = "Conversor em lote"
+
+[summary]
+en = "Converts a whole folder of SketchUp, COLLADA, glTF, OBJ, STL, DXF or DWG files into .igz documents with IngeTrazo's own importers, keeping the folder structure, with a log of every file."
+es = "Convierte una carpeta entera de archivos SketchUp, COLLADA, glTF, OBJ, STL, DXF o DWG en documentos .igz con los importadores de IngeTrazo, conservando las subcarpetas, con un registro de cada archivo."
+pt = "Converte uma pasta inteira de arquivos SketchUp, COLLADA, glTF, OBJ, STL, DXF ou DWG em documentos .igz com os importadores do IngeTrazo, mantendo as subpastas, com um registro de cada arquivo."
