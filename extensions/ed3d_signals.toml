@@ -1,0 +1,21 @@
+id = "ed3d_signals"
+version = "1.1"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_signals.py"
+sha256 = "8a082a7a67d15f542a22d2a717985211442e9b7cfdb8bcf870cfa7103f3773d2"
+ingetrazo = "0.5.11"
+tags = ["architecture", "fabrication"]
+screenshot = "ed3d_signals.webp"
+
+[name]
+es = "Señales ferroviarias 3D"
+en = "3D Railway Signals"
+pt = "Sinais ferroviários 3D"
+
+[summary]
+es = "Señales de semáforo y luminosas (Reino Unido, EE. UU. y Alemania), pórticos, señales de maniobra, letreros de vía, palancas de cabina y canaletas de cables, con huecos para LED y brazos que se mueven, listas para imprimir."
+en = "Semaphore and colour light signals (UK, USA and Germany), gantries, shunting signals, lineside signs, lever frames and cable troughing, with LED pockets and working arms, ready to print."
+pt = "Sinais de semáforo e luminosos (Reino Unido, EUA e Alemanha), pórticos, sinais de manobra, placas de via, alavancas de cabine e calhas de cabos, com cavidades para LED e braços que se movem, prontos a imprimir."
