@@ -1,0 +1,16 @@
+id = "rgl_shadow_engine"
+version = "0.4.0"
+author = "famfuch"
+author_url = "https://github.com/famfuch"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/famfuch/rgl-shadow-engine"
+download = "https://raw.githubusercontent.com/famfuch/rgl-shadow-engine/v0.4.0-beta/RGL_Shadow_Engine_v0_4_BETA.py"
+sha256 = "f11211db8dedd4a051846d2be1b7fa19c591421c972b0a75843ad5c57484e69b"
+ingetrazo = "0.6.5.1"
+tags = ["rendering", "architecture"]
+screenshot = "rgl_shadow_engine.jpg"
+[name]
+en = "RGL Shadow Engine"
+
+[summary]
+en = "Experimental shadow rendering for IngeTrazo. Uses three depth maps to improve shadow detail at near, medium and long distances. Windows only."
