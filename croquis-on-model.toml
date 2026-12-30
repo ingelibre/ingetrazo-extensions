@@ -1,0 +1,20 @@
+id = "croquis-on-model"
+version = "1.0"
+author = "Arthur de Nóbrega"
+author_url = "https://github.com/arthurarquitetoamb"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/arthurarquitetoamb/extension-ingetrazo-croquis-on-model"
+download = "https://github.com/arthurarquitetoamb/extension-ingetrazo-croquis-on-model/archive/refs/tags/1.0.zip"
+sha256 = "0de7ca6502a3927cf002b0faddff2abed3b88f58a59100ff39d9a7343e8b6d37"
+ingetrazo = "0.6.6"
+tags = ["rendering"]
+
+[name]
+es = “Croquis sobre modelo”
+en = “Croquis on model”
+pt = “Croquis no modelo”
+
+[summary]
+es = “Croquis sobre modelo - Conecta la geometría espacial con el estilo y la comunicación visual.”
+en = “Croquis on model - It bridges spatial geometry with style and visual communication.”
+pt = “Croqui no modelo - conecta a geometria espacial ao estilo e à comunicação visual.”
