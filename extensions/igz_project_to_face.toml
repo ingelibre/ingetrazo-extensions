@@ -1,0 +1,35 @@
+# Entry for the IngeTrazo extension catalog
+# (https://github.com/ingelibre/ingetrazo-extensions).
+#
+# Copy this file to that repository as `extensions/igz_project_to_face.toml`
+# and open a pull request. The `sha256` below is the fingerprint of the exact
+# archive built by `packaging/build_extension.py` and uploaded as the `v1.0.0`
+# GitHub Release asset named `igz_project_to_face-1.0.0.zip`. If you rebuild
+# the archive, replace `sha256` with the new value the build script prints (or
+# let the automatic check tell you the right one).
+#
+# Note: `id` must be lowercase letters, digits and `_` (a catalog rule). It is
+# also the folder inside the archive, which installs into
+# <plugins>/igz_project_to_face/.
+
+id = "igz_project_to_face"
+version = "1.0.0"
+author = "Ezequiel M. Rezende"
+author_url = "https://github.com/em-rezende"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/em-rezende/Ingetrazo-igz-project-to-face"
+download = "https://github.com/em-rezende/Ingetrazo-igz-project-to-face/releases/download/v1.0.0/igz_project_to_face-1.0.0.zip"
+sha256 = "405a03e79dd6493da12c5f784844b0791b3a51ec689a4983045128780a141a41"
+ingetrazo = "0.6.6"
+tags = ["architecture", "drawing", "productivity"]
+screenshot = "igz_project_to_face.png"
+
+[name]
+es = "Proyectar en cara"
+en = "Project to Face"
+pt = "Projetar na Face"
+
+[summary]
+es = "Proyecta las aristas de los grupos y componentes seleccionados sobre una cara destino: alámbrico u ocultas, según su normal, un eje global o un punto de observación, con cara de contorno, rebatimiento en XY y capas propias."
+en = "Projects the edges of the selected groups and components onto a target face: wireframe or hidden lines, along its normal, a global axis or an observer point, with a contour face, XY flattening and its own layers."
+pt = "Projeta as arestas dos grupos e componentes selecionados sobre uma face de destino: aramado ou ocultas, pela normal da face, um eixo global ou um ponto de observação, com face de contorno, rebatimento em XY e camadas próprias."
