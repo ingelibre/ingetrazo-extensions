@@ -1,0 +1,21 @@
+id = "ed3d_track_plan"
+version = "7.6"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/7ede57db48aff6ad1771d27bfc05c7280a021094/plugins/3D_Eddys/ed3d_track_plan.py"
+sha256 = "49049bba178f01a314dbc749f4bfd4f6ee3116c4555051ad38cf33e71568e923"
+ingetrazo = "0.5.11"
+tags = ["architecture", "fabrication"]
+screenshot = "ed3d_track_plan.webp"
+
+[name]
+es = "Plano de vías 3D"
+en = "3D Track Plan"
+pt = "Plano de vias 3D"
+
+[summary]
+es = "Planifica tu maqueta ferroviaria a cualquier escala: vías, desvíos, placas giratorias, puentes, túneles, andenes y señales. Constrúyela en 3D, condúcela desde la cabina e imprímela en 3D; los depósitos, también a láser."
+en = "Plan a model railway at any scale: track, points, turntables, bridges, tunnels, platforms and signals. Build it in 3D, drive it from the cab, then send it to be 3D printed, or laser cut the engine sheds."
+pt = "Planeie a sua maquete ferroviária a qualquer escala: vias, agulhas, placas giratórias, pontes, túneis, plataformas e sinais. Construa em 3D, conduza a partir da cabina e imprima em 3D; os depósitos, também a laser."
