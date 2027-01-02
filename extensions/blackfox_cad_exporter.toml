@@ -1,5 +1,5 @@
 id = "blackfox_cad_exporter"
-version = "1.0.2"
+version = "1.0.3"
 author = "David Mavrov"
 author_url = "https://github.com/davidsmavrov-debug"
 
@@ -7,9 +7,9 @@ license = "GPL-3.0-or-later"
 
 repository = "https://github.com/davidsmavrov-debug/BlackFox-CAD"
 
-download = "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/exporter-v1.0.2/IngeTrazo%20Extensions/3D%20DXF%20Exporter/BlackFox_CAD_Exporter_v1_0_2.py"
+download = "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/f299a795bba114a7f1e3a4d7084890b27538f532/IngeTrazo%20Extensions/3D%20DXF%20Exporter/BlackFox_CAD_Exporter_v1_0_3.py"
 
-sha256 = "27f453e3c244bbd510e4e1f1d08d2dc33aa8401cd93faea4000f87c7d904d948"
+sha256 = "e28499d19a0c0a078f024cb342cb01d8b21768f268deeea223efdb0fd1597725"
 
 ingetrazo = "0.6.3"
 
