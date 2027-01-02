@@ -1,0 +1,31 @@
+id = "wifi"
+version = "0.1.0"
+author = "BastelBaus"
+author_url = "https://github.com/BastelBaus"
+
+license = "GPL-3.0-or-later"
+
+repository = "https://github.com/BastelBaus/ingetrazo-wifi"
+
+download = "https://github.com/BastelBaus/ingetrazo-wifi/releases/download/v0.1.0/wifi-0.1.0.zip"
+sha256 = "c8373b6c4f83b58256538013ba3a81686ebf077301ce955ba8b02259d2591405"
+
+ingetrazo = "0.6.6"
+
+tags = ["architecture", "bim", "analysis"]
+screenshot = "wifi.webp"
+
+[name]
+es = "WiFi: cobertura inalámbrica"
+en = "WiFi: wireless coverage"
+pt = "WiFi: cobertura sem fio"
+
+[summary]
+es = "Estima la cobertura wifi y Zigbee a partir de los muros y materiales del modelo y la muestra como mapa de calor, en 3D, en planta y en láminas."
+en = "Estimates Wi-Fi and Zigbee coverage from the walls and materials of your model and shows it as a heatmap, in 3D, in plan views and on sheets."
+pt = "Estima a cobertura Wi-Fi e Zigbee a partir das paredes e materiais do modelo e a mostra como mapa de calor, em 3D, em planta e em pranchas."
+
+[description]
+es = "Coloca puntos de acceso, elige suelos y aparatos (móvil, tele, robot aspirador) y calcula. Una lista muestra con qué material cuenta cada elemento. Redes: wifi 2,4, 5 y 6 GHz y Zigbee/Thread. Interfaz en inglés y alemán. Incluye tutorial y casas de ejemplo en el repositorio. Los valores son estimaciones, no mediciones."
+en = "Place access points, pick floors and devices (phone, TV, robot vacuum) and calculate. A check list shows which material each element counts as. Networks: Wi-Fi 2.4, 5 and 6 GHz and Zigbee/Thread. Interface in English and German. The repository has a tutorial and example houses. All values are estimates, not measurements."
+pt = "Coloque pontos de acesso, escolha pisos e aparelhos (celular, TV, robô aspirador) e calcule. Uma lista mostra com qual material cada elemento conta. Redes: Wi-Fi 2,4, 5 e 6 GHz e Zigbee/Thread. Interface em inglês e alemão. O repositório tem tutorial e casas de exemplo. Os valores são estimativas, não medições."
